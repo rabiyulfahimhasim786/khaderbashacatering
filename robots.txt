@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rabiyulfahimhasim786.github.io/khaderbashacatering/sitemap.xml
